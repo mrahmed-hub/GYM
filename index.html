@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grithall Athletic Club</title>
+<meta name="claude:search" content="A complete gym website in the style of an old athletic club, with athletes in front of a brass arch, engraved serif lettering, sepia photos and ivory paper cards. It has a class timetable, a week planner, membership plans, a photo gallery, a free class booking form that opens WhatsApp, and an owner screen for bookings and prices. Fitness club landing page.">
+<meta name="description" content="Coached strength, fitness, boxing and mobility classes. Book a free first class.">
+<!-- Keeps this copy out of Google. Delete the next line when a real gym buys the site. --><meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,700;6..96,800&family=EB+Garamond:wght@400;600&family=Barlow:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="classic.css"></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="logo" href="#home" data-g="name">Grithall</a>
+<button id="menuBtn" class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav"><a href="#home">Home</a><a href="#about">About</a><a href="#classes">Classes</a><a href="#timetable">Timetable</a><a href="#plans">Prices</a><a href="#photos">Gallery</a><a href="#visit">Contact</a><a class="btn" href="#book">Free class</a></nav></header>
+
+<main id="main">
+<section id="home" class="hero smoke">
+  <h1 id="headline" class="huge"></h1>
+  <img class="man" src="img/man.webp" alt="Athlete holding a dumbbell" width="914" height="1520" fetchpriority="high">
+  <a class="seal" href="#book" aria-label="First class free, book now"><svg viewBox="0 0 200 200" aria-hidden="true"><defs><path id="ring" d="M100 100m-74 0a74 74 0 1 1 148 0a74 74 0 1 1-148 0"/></defs><circle cx="100" cy="100" r="97"/><circle cx="100" cy="100" r="91"/><circle cx="100" cy="100" r="58"/><text class="r"><textPath href="#ring" textLength="452">FIRST CLASS FREE ✦ ALL LEVELS WELCOME ✦ </textPath></text><text class="n" x="100" y="121" text-anchor="middle">1st</text></svg></a>
+  <div class="wrap foot"><div><p data-g="intro"></p><div class="row"><a class="btn" href="#book">Book a free class</a><a class="btn line" href="#plans">See prices</a></div></div><div class="next" id="next" aria-live="polite"></div></div>
+</section>
+
+<section id="about" class="panel"><div class="wrap two mid">
+  <img class="photo" src="img/floor.webp" alt="The gym floor with racks, benches and dumbbells" width="1536" height="1023">
+  <div><p class="tag">The gym</p><h2>A floor built for work</h2><p>Racks, bars, rowers and heavy bags, with room to move between them. A coach is on the floor in every class, so you always know what to do next.</p><p>Groups stay small on purpose. We learn your name, your lifts and the shoulder that bothers you on cold mornings.</p><a class="btn" href="#week">Plan my week</a></div>
+</div></section>
+
+<section class="smoke two-b duo"><div class="wrap two mid">
+  <div><p class="tag">Why train here</p><h2>Coaching comes first</h2>
+  <ul class="why">
+    <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 24h40M12 13v22M36 13v22M7 18v12M41 18v12"/></svg><h3>Real equipment</h3><p>Enough bars and racks that nobody waits.</p></li>
+    <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="15" r="8"/><path d="M8 43c1-10 7-15 16-15s15 5 16 15"/></svg><h3>A coach every time</h3><p>Someone watches your form in every class.</p></li>
+    <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="26" r="17"/><path d="M24 16v10l7 5M19 4h10"/></svg><h3>Early and late</h3><p>Classes before work and after it.</p></li>
+    <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 6h32v36H8zM16 18h16M16 27h16M16 36h9"/></svg><h3>No long contract</h3><p>Plans run from month to month.</p></li>
+  </ul></div>
+  <div class="stage"><p id="bigBoxer" class="huge" aria-hidden="true"></p><img src="img/boxer.webp" alt="Boxer with wrapped hands in guard" width="731" height="1523" loading="lazy"></div>
+</div></section>
+
+<section id="classes" class="panel"><div class="wrap"><div class="center"><p class="tag">What we teach</p><h2>Four ways to train</h2></div><div id="classList" class="rounds"></div><p class="center"><a class="btn" href="#timetable">See the timetable</a></p></div></section>
+
+<section class="factband"><div class="wrap facts" id="facts"></div></section>
+
+<section id="week" class="panel"><div class="wrap two">
+  <div><p class="tag">Week planner</p><h2>Plan your week</h2><p>Tell us your goal and when you're free. We pick the classes for you.</p>
+    <fieldset><legend>My goal</legend><div id="goals" class="opts"></div></fieldset>
+    <div class="pair2"><fieldset><legend>Days a week</legend><div class="step"><button type="button" id="less" aria-label="One day less">−</button><output id="days">3</output><button type="button" id="more" aria-label="One day more">+</button></div></fieldset>
+    <fieldset><legend>I can come</legend><div id="when" class="opts"></div></fieldset></div></div>
+  <div id="plan" class="myweek" aria-live="polite"></div>
+</div></section>
+
+<section id="timetable" class="dark"><div class="wrap"><p class="tag">Timetable</p><h2>This week's classes</h2>
+  <div class="tools"><div id="dayTabs" class="opts" role="group" aria-label="Day"></div><div id="types" class="opts" role="group" aria-label="Class type"></div></div><ul id="slots"></ul></div></section>
+
+<section class="smoke two-b duo flip"><div class="wrap two mid">
+  <div class="stage"><p id="bigCoach" class="huge" aria-hidden="true"></p><img src="img/coach.webp" alt="Coach with a stopwatch and clipboard" width="906" height="1522" loading="lazy"></div>
+  <div><p class="tag">Day one</p><h2>Your first visit</h2><ol class="steps"><li><b>Arrive ten minutes early.</b> A coach shows you the changing rooms and the floor.</li><li><b>Tell us about you.</b> Old injuries, your goal, how long since you last trained.</li><li><b>Train with the class.</b> You do the same session, at a weight that suits you.</li><li><b>Decide later.</b> Go home, sleep on it, and join only if you liked it.</li></ol><a class="btn" href="#book">Book a free class</a></div>
+</div></section>
+
+<section id="plans" class="panel"><div class="wrap"><div class="center"><p class="tag">Membership</p><h2>Pick your plan</h2><div id="term" class="opts" role="group" aria-label="How to pay"></div></div><div id="planList" class="cards"></div></div></section>
+
+<section id="photos" class="dark"><div class="wrap"><p class="tag">Gallery</p><h2>Inside the gym</h2><div id="gallery" class="gallery"></div></div></section>
+
+<section id="visit" class="panel"><div class="wrap two">
+  <div><p class="tag">Find us</p><h2>Hours and address</h2><p id="open" class="gold big"></p><table><tbody id="hours"></tbody></table>
+  <address><span data-g="address"></span><br><a id="tel" data-g="phone"></a><br><a id="mail"></a></address><a class="btn line" id="map" target="_blank" rel="noopener">Open in Google Maps</a></div>
+  <div><p class="tag">Good to know</p><h2>Common questions</h2><div id="faq"></div></div>
+</div></section>
+
+<section id="book" class="smoke"><div class="wrap two">
+  <div><p class="tag">Free class</p><h2>Your first class is on us</h2><p>Choose a class and send it to us on WhatsApp. We reply to confirm your place.</p><div id="picked" class="picked" aria-live="polite"></div></div>
+  <div class="formbox"><form id="form" name="trial" method="POST" data-netlify="true" netlify-honeypot="website" novalidate>
+    <input type="hidden" name="form-name" value="trial"><p class="sr" aria-hidden="true"><input name="website" id="website" tabindex="-1" autocomplete="off" aria-label="Leave empty"></p>
+    <label for="fName">Your name</label><input id="fName" name="name" autocomplete="name" required>
+    <label for="fPhone">Phone or WhatsApp number</label><input id="fPhone" name="phone" type="tel" autocomplete="tel" required>
+    <div class="pair"><div><label for="fDay">Day</label><select id="fDay" name="day"></select></div><div><label for="fSlot">Class</label><select id="fSlot" name="class"></select></div></div>
+    <label for="fPlan">Plan you're interested in</label><select id="fPlan" name="plan"></select>
+    <label for="fNote">Anything we should know? <span>(optional)</span></label><textarea id="fNote" name="note" rows="3"></textarea>
+    <p id="err" class="err" role="alert"></p><button class="btn" type="submit">Book my free class</button>
+  </form><div id="done" class="done" hidden tabindex="-1"></div></div>
+</div></section>
+</main>
+
+<section id="owner" class="owner dark" hidden><div class="wrap">
+  <div class="split"><h1>Owner screen</h1><a class="btn line" href="#home">Back to website</a></div>
+  <p>Bookings made on this device.</p>
+  <div id="counts" class="counts"></div>
+  <div class="split"><h2>Bookings</h2><button type="button" id="copy" class="btn line">Copy as spreadsheet</button></div><div id="list"></div>
+  <h2>Plan prices</h2><p>Change a price and the website shows it straight away.</p><div id="prices" class="prices"></div><button type="button" id="reset" class="btn line">Put the original prices back</button>
+</div></section>
+
+<footer><div class="wrap"><div><a class="logo" href="#home" data-g="name"></a><p data-g="motto"></p></div>
+<nav aria-label="Footer"><a href="#about">About</a><a href="#classes">Classes</a><a href="#timetable">Timetable</a><a href="#plans">Prices</a><a href="#photos">Gallery</a><a href="#visit">Contact</a><a href="#owner">Owner screen</a></nav></div>
+<div class="bar"><div class="wrap"><span>© <span id="yr"></span> <span data-g="name"></span></span><span>Website by <a id="credit" target="_blank" rel="noopener"></a></span></div></div></footer>
+<dialog id="box" aria-label="Photo"><img id="boxImg" alt=""><p id="boxText"></p><div><button type="button" id="prev">Previous</button><button type="button" id="shut">Close</button><button type="button" id="nextPic">Next</button></div></dialog>
+<div class="dock"><a href="#book" class="btn">Book a free class</a><a id="dockWa" class="btn line" target="_blank" rel="noopener">WhatsApp</a></div>
+<script src="config.js"></script><script src="app.js"></script></body></html>
